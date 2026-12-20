@@ -1,3 +1,6 @@
+// Código MYSQL para a criação do banco de dados do AppBanco com as entidades Cliente, Agência, Conta e Movimentação.
+
+
 CREATE DATABASE IF NOT EXISTS AppBanco 
 CHARACTER SET utf8mb4
 COLLATE utf8mb4_unicode_ci;
